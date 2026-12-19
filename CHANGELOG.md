@@ -1,6 +1,6 @@
 # Changelog
 
-## [Unreleased]
+## [3.0.0] — 2026-12-19
 ### Changed
 - **Requires Node.js 22 or newer** (was 20). Node 20 is past end of life, and CI only tests 22 and 24. Release this in a new major version
 - Dependency floors raised to the versions CI tests: `@modelcontextprotocol/sdk` ^1.32.2, `axios` ^1.22.0; `@types/node` ^22

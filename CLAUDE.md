@@ -17,7 +17,7 @@ npm run build
 npm start
 
 # Add to Claude Code (published on npm; pass settings with -e)
-claude mcp add ppdm-alert-bot -e SLACK_WEBHOOK_URL=... -- npx -y ppdm-alert-bot
+claude mcp add ppdm-alert-bot -e SLACK_WEBHOOK_URL=... -- npx -y ppdm-alert-bot@3
 
 # Releases: bump package.json, then create GitHub release vX.Y.Z — publish.yml
 # publishes to npm via trusted publishing (refuses if the tag != package.json)
