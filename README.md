@@ -7,7 +7,7 @@
 [![npm](https://img.shields.io/npm/v/ppdm-alert-bot?style=flat-square&color=6366f1)](https://www.npmjs.com/package/ppdm-alert-bot)
 [![License](https://img.shields.io/badge/license-MIT-22c55e?style=flat-square)](LICENSE)
 [![CI](https://img.shields.io/github/actions/workflow/status/Moodswing9/ppdm-alert-bot/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/Moodswing9/ppdm-alert-bot/actions/workflows/ci.yml)
-[![Node](https://img.shields.io/badge/node-20%2B-3b82f6?style=flat-square)](#requirements)
+[![Node](https://img.shields.io/badge/node-22%2B-3b82f6?style=flat-square)](#requirements)
 
 </div>
 
@@ -30,7 +30,7 @@
 
 ## Requirements
 
-- Node.js 20+ (CI runs on 22 and 24)
+- Node.js 22+ (CI runs on 22 and 24)
 - At least one destination: a Slack incoming webhook, a Teams incoming webhook, a PagerDuty Events API v2 routing key, or an SMTP account
 - For SLA and storage checks: network access to the PPDM REST API and an account that can read assets and storage systems
 
