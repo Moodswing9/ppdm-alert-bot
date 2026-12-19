@@ -12,8 +12,9 @@
 </div>
 
 > [!IMPORTANT]
-> **Upgrading from 1.x:** 2.0 verifies PPDM's TLS certificate. If your PPDM uses a self-signed certificate, set `PPDM_CA_FILE` (see [TLS certificates](#tls-certificates)), or the poller's connection will fail.
-> If you registered `npx -y ppdm-alert-bot` without a version, you already run 2.0. To stay on 1.x until you've set the CA file, register `npx -y ppdm-alert-bot@1` (1.x does **not** verify certificates).
+> **Upgrading from 2.x:** 3.0 requires **Node.js 22 or newer** (2.x ran on Node 20). Nothing else changed. If you registered `npx -y ppdm-alert-bot` without a version on an older Node, you already run 3.0 and it will not start: upgrade Node, or register `npx -y ppdm-alert-bot@2` until you can.
+>
+> **Upgrading from 1.x:** 2.0 and later verify PPDM's TLS certificate. If your PPDM uses a self-signed certificate, set `PPDM_CA_FILE` (see [TLS certificates](#tls-certificates)), or the poller's connection will fail.
 
 ---
 
@@ -39,7 +40,7 @@
 ## Quick start
 
 ```bash
-npm install -g ppdm-alert-bot@2
+npm install -g ppdm-alert-bot@3
 ppdm-alert-bot
 ```
 
@@ -150,14 +151,14 @@ Register it with Claude Code, passing your settings with `-e`:
 claude mcp add ppdm-alert-bot \
   -e SLACK_WEBHOOK_URL=https://hooks.slack.com/services/... \
   -e PPDM_HOST=ppdm.example.com -e PPDM_USER=admin -e PPDM_PASS=... \
-  -- npx -y ppdm-alert-bot@2
+  -- npx -y ppdm-alert-bot@3
 ```
 
 Add any other variables from [Configuration](#configuration) the same way.
 
-The first `npx` start downloads the package and can take up to a minute. For instant starts, install it once with `npm install -g ppdm-alert-bot@2` and register `-- ppdm-alert-bot` instead of `-- npx -y ppdm-alert-bot@2`.
+The first `npx` start downloads the package and can take up to a minute. For instant starts, install it once with `npm install -g ppdm-alert-bot@3` and register `-- ppdm-alert-bot` instead of `-- npx -y ppdm-alert-bot@3`.
 
-The `@2` pins the major version, so a future breaking release never reaches you without you choosing it.
+The `@3` pins the major version, so a future breaking release never reaches you without you choosing it.
 
 | Tool | What it does |
 |:---|:---|
