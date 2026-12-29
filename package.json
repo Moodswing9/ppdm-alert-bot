@@ -34,7 +34,7 @@
     "@modelcontextprotocol/sdk": "^1.32.2",
     "axios": "^1.22.0",
     "dotenv": "^18.0.9",
-    "nodemailer": "^10.0.13",
+    "nodemailer": "^11.1.0",
     "zod": "^4.6.6"
   },
   "devDependencies": {
